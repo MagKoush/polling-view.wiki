@@ -1,6 +1,6 @@
 ## This wiki will define the application experience from the voter's perspective.
 
-This guide assumes an admin has created an election in the back-end, in which they have defined the elections polls and users (voters) who will be voting.
+This guide assumes an admin has created an election in the back-end, in which they have defined the election polls and users (voters) who will be voting.
 
 1. The user (voter) receives an email from the app with a the login URL and token code (password)
 2. The login page accepts 2 parameters for authentication: email address & token code
